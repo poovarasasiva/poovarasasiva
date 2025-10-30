@@ -30,4 +30,3 @@ An open-source AI platform for semantic document search & summarization
 
 ### 📈 GitHub Insights
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=poovarasasiva&layout=compact&theme=tokyonight)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=poovarasasiva&show_icons=true&theme=tokyonight)
