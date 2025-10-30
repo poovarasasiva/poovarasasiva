@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Poovarasa Siva
 
-<!--
-**poovarasasiva/poovarasasiva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Full Stack Engineer | .NET + Angular | AI Enthusiast**
 
-Here are some ideas to get you started:
+- 🧠 Building intelligent, scalable systems that connect AI, APIs, and people  
+- 💡 Passionate about clean architecture, performance tuning, and system design  
+- 🔭 Currently engineering AI-driven solutions
+- 🌐 Delivered production-scale enterprise features  
+- 🧰 Tech Stack: `.NET`, `Angular`, `Azure`, `MongoDB`, `AI (OpenAI, RAG)`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧩 Featured Project
+#### [AskMyDocs — AI Document Intelligence App](https://askmydocuments.netlify.app)
+An open-source AI platform for semantic document search & summarization  
+🧱 **Stack:** .NET 10, Angular 20, MongoDB, Docker, Hugging Face, CQRS  
+🔍 **Highlights:**
+- Built scalable, modular backend using Clean Architecture + MediatR  
+- Integrated RAG + embedding-based semantic search  
+- Automated CI/CD using GitHub Actions  
+
+---
+
+### 🛠 Tech Toolbox
+| Backend | Frontend | Cloud/DevOps | AI/Testing |
+|----------|-----------|---------------|-------------|
+| .NET Core, LINQ, CQRS | Angular 20, TypeScript | Azure, Docker, GitHub Actions | RAG, OpenAI, xUnit |
+
+---
+
+### 📈 GitHub Insights
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=poovarasasiva&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=poovarasasiva&show_icons=true&theme=tokyonight)
